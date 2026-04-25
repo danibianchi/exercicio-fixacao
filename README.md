@@ -1,0 +1,1 @@
+Olá! Eu sou a Daniela, e este é um exercício de fixação de GitHub.
